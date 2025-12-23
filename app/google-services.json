@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "792303804474",
+    "project_id": "trinkapp-65214",
+    "storage_bucket": "trinkapp-65214.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792303804474:android:6a0fe9487c95ed20261503",
+        "android_client_info": {
+          "package_name": "fun.piepmats.trinkapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsfX0FgEkLqwEDY0I_l_A3cUMmEtOVpWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
